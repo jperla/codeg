@@ -197,6 +197,22 @@ export const PROVIDER_PRESETS: readonly ProviderPreset[] = [
     keysUrl: "https://openrouter.ai/keys",
   },
   {
+    id: "trustedrouter",
+    name: "TrustedRouter",
+    endpoints: [
+      {
+        protocol: "anthropic_messages",
+        baseUrl: "https://api.trustedrouter.com",
+      },
+      {
+        protocol: "openai_responses",
+        baseUrl: "https://api.trustedrouter.com/v1",
+      },
+      { protocol: "openai_chat", baseUrl: "https://api.trustedrouter.com/v1" },
+    ],
+    keysUrl: "https://trustedrouter.com/console/api-keys?utm_source=codeg",
+  },
+  {
     id: "siliconflow-cn",
     name: "SiliconFlow",
     region: "cn",
